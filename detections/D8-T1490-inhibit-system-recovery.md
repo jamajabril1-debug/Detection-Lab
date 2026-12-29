@@ -27,6 +27,10 @@ index=attack_data source="T1490-sysmon.log"
 - `wbadmin delete systemstatebackup -keepVersions:0`
 - `cmd.exe /c "wbadmin delete systemstatebackup -keepVersions:0"`
 
+<img width="1907" height="427" alt="D8 testresultat i Splunk" src="https://github.com/user-attachments/assets/bff7d173-172f-4676-91f6-0fae4ca87bb4" />
+
+
+
 Processkedja: powershell.exe → cmd.exe → vssadmin.exe / wbadmin.exe
 
 ## Vad jag lärde mig
